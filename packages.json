@@ -1,0 +1,33 @@
+{
+    "fastfetch": {
+        "repo": "fastfetch-cli/fastfetch",
+        "assets": {
+            "debian": "amd64.deb",
+            "arch": ".tar.gz",
+            "fedora": "rpm",
+            "windows": ".zip"
+        },
+        "deps": {
+            "debian": ["curl", "libc6"],
+            "arch": ["curl"],
+            "fedora": ["curl"],
+            "windows": []
+        }
+    },
+
+    "nvim": {
+        "repo": "neovim/neovim",
+        "assets": {
+            "debian": "linux64.deb",
+            "arch": ".tar.gz",
+            "fedora": ".rpm",
+            "windows": ".zip"
+        },
+        "deps": {
+            "debian": ["python3"],
+            "arch": ["python"],
+            "fedora": ["python3"],
+            "windows": []
+        }
+    }
+}
