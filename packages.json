@@ -14,20 +14,230 @@
             "windows": []
         }
     },
-
-   "nvim": {
-    "repo": "neovim/neovim",
-    "version": "0.9.1",
-    "assets": {
-        "debian": "nvim-linux64.tar.gz",
-        "arch": "nvim-linux64.tar.gz",
-        "fedora": "nvim-linux64.tar.gz",
-        "windows": "nvim-win64.zip"
+    "nvim": {
+        "repo": "neovim/neovim",
+        "assets": {
+            "debian": "nvim-linux64.tar.gz",
+            "arch": "nvim-linux64.tar.gz",
+            "fedora": "nvim-linux64.tar.gz",
+            "windows": "nvim-win64.zip"
+        },
+        "deps": {
+            "debian": ["python3"],
+            "arch": ["python"],
+            "fedora": ["python3"],
+            "windows": []
+        }
     },
-    "deps": {
-        "debian": ["python3"],
-        "arch": ["python"],
-        "fedora": ["python3"],
-        "windows": []
+    "bat": {
+        "repo": "sharkdp/bat",
+        "assets": {
+            "debian": "bat_amd64.deb",
+            "arch": "bat.tar.gz",
+            "fedora": "bat.rpm",
+            "windows": "bat.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "fd": {
+        "repo": "sharkdp/fd",
+        "assets": {
+            "debian": "fd_amd64.deb",
+            "arch": "fd.tar.gz",
+            "fedora": "fd.rpm",
+            "windows": "fd.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "htop": {
+        "repo": "htop-dev/htop",
+        "assets": {
+            "debian": "htop_amd64.deb",
+            "arch": "htop.tar.gz",
+            "fedora": "htop.rpm",
+            "windows": "htop.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "ripgrep": {
+        "repo": "BurntSushi/ripgrep",
+        "assets": {
+            "debian": "ripgrep_amd64.deb",
+            "arch": "ripgrep.tar.gz",
+            "fedora": "ripgrep.rpm",
+            "windows": "ripgrep.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "exa": {
+        "repo": "ogham/exa",
+        "assets": {
+            "debian": "exa_amd64.deb",
+            "arch": "exa.tar.gz",
+            "fedora": "exa.rpm",
+            "windows": "exa.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "micro": {
+        "repo": "zyedidia/micro",
+        "assets": {
+            "debian": "micro_amd64.deb",
+            "arch": "micro.tar.gz",
+            "fedora": "micro.rpm",
+            "windows": "micro.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "go": {
+        "repo": "golang/go",
+        "assets": {
+            "debian": "go-linux-amd64.tar.gz",
+            "arch": "go-linux-amd64.tar.gz",
+            "fedora": "go-linux-amd64.tar.gz",
+            "windows": "go-windows-amd64.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "python": {
+        "repo": "python/cpython",
+        "assets": {
+            "debian": "Python.tgz",
+            "arch": "Python.tar.gz",
+            "fedora": "Python.rpm",
+            "windows": "Python.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "nodejs": {
+        "repo": "nodejs/node",
+        "assets": {
+            "debian": "node-linux-x64.tar.gz",
+            "arch": "node-linux-x64.tar.gz",
+            "fedora": "node-linux-x64.rpm",
+            "windows": "node-windows-x64.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "yarn": {
+        "repo": "yarnpkg/yarn",
+        "assets": {
+            "debian": "yarn.deb",
+            "arch": "yarn.tar.gz",
+            "fedora": "yarn.rpm",
+            "windows": "yarn.zip"
+        },
+        "deps": {
+            "debian": ["nodejs"],
+            "arch": ["nodejs"],
+            "fedora": ["nodejs"],
+            "windows": []
+        }
+    },
+    "docker": {
+        "repo": "docker/cli",
+        "assets": {
+            "debian": "docker.deb",
+            "arch": "docker.tar.gz",
+            "fedora": "docker.rpm",
+            "windows": "docker.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "docker-compose": {
+        "repo": "docker/compose",
+        "assets": {
+            "debian": "docker-compose.deb",
+            "arch": "docker-compose.tar.gz",
+            "fedora": "docker-compose.rpm",
+            "windows": "docker-compose.zip"
+        },
+        "deps": {
+            "debian": ["docker"],
+            "arch": ["docker"],
+            "fedora": ["docker"],
+            "windows": []
+        }
+    },
+    "git": {
+        "repo": "git/git",
+        "assets": {
+            "debian": "git.deb",
+            "arch": "git.tar.gz",
+            "fedora": "git.rpm",
+            "windows": "git.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
+    },
+    "cmake": {
+        "repo": "Kitware/CMake",
+        "assets": {
+            "debian": "cmake.deb",
+            "arch": "cmake.tar.gz",
+            "fedora": "cmake.rpm",
+            "windows": "cmake.zip"
+        },
+        "deps": {
+            "debian": [],
+            "arch": [],
+            "fedora": [],
+            "windows": []
+        }
     }
 }
+
