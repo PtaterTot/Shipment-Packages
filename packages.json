@@ -15,19 +15,19 @@
         }
     },
 
-    "nvim": {
-        "repo": "neovim/neovim",
-        "assets": {
-            "debian": "linux64.deb",
-            "arch": ".tar.gz",
-            "fedora": ".rpm",
-            "windows": ".zip"
-        },
-        "deps": {
-            "debian": ["python3"],
-            "arch": ["python"],
-            "fedora": ["python3"],
-            "windows": []
-        }
+   "nvim": {
+    "repo": "neovim/neovim",
+    "version": "0.9.1",
+    "assets": {
+        "debian": "nvim-linux64.tar.gz",
+        "arch": "nvim-linux64.tar.gz",
+        "fedora": "nvim-linux64.tar.gz",
+        "windows": "nvim-win64.zip"
+    },
+    "deps": {
+        "debian": ["python3"],
+        "arch": ["python"],
+        "fedora": ["python3"],
+        "windows": []
     }
 }
